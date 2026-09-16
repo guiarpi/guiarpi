@@ -14,10 +14,8 @@ Currently working as a **Data Quality Analyst (GenAI Specialist)** at Wipro, whe
 |---|---|---|
 | [🔧 Olist Data Platform](https://github.com/guiarpi/olist-data-platform) | ELT pipeline + 3-layer dbt model (staging → intermediate → marts) with RFM segmentation and seller performance mart | Python · dbt · DuckDB · GitHub Actions |
 | [🕵️ Fraud Detection](https://github.com/guiarpi/Fraud-Detection) | Rule-based + ML fraud detection pipeline with automated email alerts and stored procedures | Python · PostgreSQL · scikit-learn |
-| [📉 Customer Churn Prediction](https://github.com/guiarpi/customer-churn-prediction) | Logistic regression churn model (82% accuracy) with class imbalance handling and feature importance | Python · scikit-learn · Pandas |
-| [📊 User Behaviour & Product Analytics](https://github.com/guiarpi/user-behaviour-analytics) | End-to-end product analytics: funnel analysis, retention curves, RFM segmentation | SQL · Power BI |
-| [🧪 A/B Test Analysis](https://github.com/guiarpi/ab-test-analysis) | Two-proportion z-test with power analysis, sample size calculation, and stakeholder summary | Python · SciPy · Excel |
-| [🤖 Data Quality AI Framework](https://github.com/guiarpi/data-quality-ai-framework) | Agentic data quality framework combining deterministic validation with LLM-based anomaly interpretation | Python · LLM APIs · Prompt Engineering |
+| [📊 User Behaviour & Product Analytics](https://github.com/guiarpi/GA4-funnel-analysis) | End-to-end product analytics: funnel analysis, retention curves, RFM segmentation | SQL · Power BI |
+| [🤖 Data Quality AI Framework](https://github.com/guiarpi/data-quality-agent) | Agentic data quality framework combining deterministic validation with LLM-based anomaly interpretation | Python · LLM APIs · Prompt Engineering |
 
 ---
 
