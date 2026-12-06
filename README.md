@@ -8,14 +8,41 @@ Currently working as a **Data Quality Analyst (GenAI Specialist)** at Wipro, whe
 
 ---
 
-## Projects
+## Featured: the Olist data portfolio
+
+One Brazilian e-commerce dataset (~100k real orders) taken end to end, the way a data team would: a tested data
+model, governance that fails the build when the data is wrong, then a business case and product analytics on top.
+Every number traces back to one source of truth.
+
+**[→ Start at the overview page](https://guiarpi.github.io/olist-portfolio/)**
+
+```mermaid
+flowchart LR
+    raw[Olist raw CSVs] --> p1["1 · Data platform<br/>dbt + DuckDB marts"]
+    p1 --> p3["3 · Business case<br/>SQL, deck, dashboard"]
+    p1 --> p4["4 · Product analytics<br/>segments, A/B design"]
+    p1 --> p5["5 · Power BI<br/>(in progress)"]
+    p2["2 · Governance<br/>contracts in CI"] -. checks .-> p1
+```
+
+| Part | Project | What it shows | Stack |
+|---|---|---|---|
+| 1 | [olist-data-platform](https://github.com/guiarpi/olist-data-platform) | ELT pipeline and 3-layer dbt model building tested order, seller and customer marts | dbt · DuckDB · SQL · GitHub Actions |
+| 2 | [olist-data-governance](https://github.com/guiarpi/olist-data-governance) | Data contracts enforced in CI, generated dictionary, [quality scorecard](https://guiarpi.github.io/olist-data-governance/docs/scorecard.html), LGPD notes | Python · YAML · DuckDB |
+| 3 | [olist-business-case](https://github.com/guiarpi/olist-business-case) | Seller growth strategy: SQL, findings deck, one-page summary, [live dashboard](https://guiarpi.github.io/olist-business-case/deck/dashboard.html) | SQL · Python · Chart.js |
+| 4 | [olist-product-analytics](https://github.com/guiarpi/olist-product-analytics) | Customer segments, cohort retention, A/B test design with power analysis, regional delivery | Jupyter · pandas · statsmodels |
+| 5 | Power BI dashboard | Self-serve reporting on the same marts | Power BI · DAX (in progress) |
+| 6 | [olist-portfolio](https://guiarpi.github.io/olist-portfolio/) | Overview page: how it fits together and what it found | GitHub Pages |
+
+---
+
+## Other projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [🔧 Olist Data Platform](https://github.com/guiarpi/olist-data-platform) | ELT pipeline + 3-layer dbt model (staging → intermediate → marts) with RFM segmentation and seller performance mart | Python · dbt · DuckDB · GitHub Actions |
-| [🕵️ Fraud Detection](https://github.com/guiarpi/Fraud-Detection) | Rule-based + ML fraud detection pipeline with automated email alerts and stored procedures | Python · PostgreSQL · scikit-learn |
-| [📊 User Behaviour & Product Analytics](https://github.com/guiarpi/GA4-funnel-analysis) | End-to-end product analytics: funnel analysis, retention curves, RFM segmentation | SQL · Power BI |
+| [📊 GA4 Product Analytics](https://github.com/guiarpi/ga4-product-analytics) | Funnel, cohort retention and device segmentation on Google's public GA4 export, with an [interactive dashboard](https://guiarpi.github.io/ga4-product-analytics/dashboard.html) and an LLM-written product brief checked against the computed results | SQL (BigQuery) · Python · SciPy · LLM APIs |
 | [🤖 Data Quality AI Framework](https://github.com/guiarpi/data-quality-agent) | Agentic data quality framework combining deterministic validation with LLM-based anomaly interpretation | Python · LLM APIs · Prompt Engineering |
+| [🕵️ Fraud Detection](https://github.com/guiarpi/cost-sensitive-fraud-detection) | Rule-based + ML fraud detection pipeline with automated email alerts and stored procedures | Python · PostgreSQL · scikit-learn |
 
 ---
 
@@ -32,8 +59,7 @@ Currently working as a **Data Quality Analyst (GenAI Specialist)** at Wipro, whe
 
 ## Currently building
 
-- **`olist-data-platform`** — production-style ELT pipeline on Brazilian e-commerce data using dbt + DuckDB, with data governance layer (data contracts, dictionary, quality scorecards)
-- **Business analysis case study** — structured BA deliverables (exec summary, KPI framework, recommendations deck) on top of the same dataset
+- **Olist Power BI dashboard** (part 5 of the Olist portfolio): a star schema and DAX measures on the same marts, validated against the platform's numbers
 
 ---
 
