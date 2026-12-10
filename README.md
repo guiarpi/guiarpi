@@ -41,6 +41,7 @@ flowchart LR
 | Project | What it is | Stack |
 |---|---|---|
 | [📊 GA4 Product Analytics](https://github.com/guiarpi/ga4-product-analytics) | Funnel, cohort retention and device segmentation on Google's public GA4 export, with an [interactive dashboard](https://guiarpi.github.io/ga4-product-analytics/dashboard.html) and an LLM-written product brief checked against the computed results | SQL (BigQuery) · Python · SciPy · LLM APIs |
+| [📉 Customer Churn Prediction](https://github.com/guiarpi/customer-churn-prediction) | Who churns, when, and who is worth keeping: cost-sensitive classifiers, stratified Cox survival and expected-value retention targeting, with a save-rate experiment design and an [interactive dashboard](https://guiarpi.github.io/customer-churn-prediction/) | Python · lifelines · scikit-learn · DuckDB |
 | [🤖 Data Quality AI Framework](https://github.com/guiarpi/data-quality-agent) | Agentic data quality framework combining deterministic validation with LLM-based anomaly interpretation | Python · LLM APIs · Prompt Engineering |
 | [🕵️ Fraud Detection](https://github.com/guiarpi/cost-sensitive-fraud-detection) | Rule-based + ML fraud detection pipeline with automated email alerts and stored procedures | Python · PostgreSQL · scikit-learn |
 
